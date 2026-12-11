@@ -1,4 +1,7 @@
 <!-- programme-header:v2 -->
+
+![iKant / CORA - AI-agent self-production learning experiment; ChatGPT Edu / Projects; not production-ready; not an enterprise candidate; not certified; closed, unmaintained, no professional reliance](docs/ai-agent-learning.svg)
+
 > **ROA Research Programme · A-OSP ecosystem** — [Author & programme hub](https://github.com/Luke883i/academics) · [ROA theory](https://github.com/Luke883i/ROA) · [CORA assurance](https://github.com/Luke883i/cora). Every repository is independently readable. Membership does not imply formal derivation, shared runtime, scientific validation, certification, or production readiness. Repository-local code, evidence, and governance remain authoritative.
 
 **Closed, unmaintained experiment · Not enterprise-ready · Not certified · Not for professional reliance**
